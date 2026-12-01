@@ -4,8 +4,8 @@ This repository contains a collection of digital data that can be used in histor
 
 ## Datasets
 
-- [Eastern Han Sound Glosses-pub.xlsx](Eastern Han Sound Glosses-pub.xlsx)
-- [Xiongnu words in Han period-pub.xlsx](Xiongnu words in Han period-pub.xlsx)
+- [Eastern Han Sound Glosses-pub.xlsx](./Eastern%20Han%20Sound%20Glosses-pub.xlsx)
+- [Xiongnu words in Han period-pub.xlsx](./Xiongnu%20words%20in%20Han%20period-pub.xlsx)
 
 ## Instruction
 
